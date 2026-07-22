@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tools/
+max_variance_ratios.csv
+variance_ratio_artifacts.json
